@@ -32,4 +32,4 @@ MEC|f66a6f648547af78d03e6650d6d7ccc6|Toronto Raptors|Denver Nuggets|2.43|0.00|1.
 MEC|7410d74e93358cbc8124db3fb9af2e53|Detroit Pistons|Orlando Magic|1.50|0.00|2.60
 MEC|5aeadcadff3284becae4c7279bd252ec|Portland Trail Blaze|New Orleans Pelicans|1.16|0.00|3.65
 MEC|077041bb6b66ea722682979bcf86f66e|Golden State Warrior|Los Angeles Clippers|1.67|0.00|2.30
-MEC|99e180a053ac5458a110ad902fa0dd6e|Sacramento Kings|Minnesota Timberwolv|3.70|0.00|1.34
+MEC|99e180a053ac5458a110ad902fa0dd6e|Sacramento Kings|Minnesota Timberwolv|3.75|0.00|1.34
