@@ -12,6 +12,7 @@ REZ|5aeadcadff3284becae4c7279bd252ec|1
 REZ|9e8c8437d6a8b9db51a082a9005f28a1|3
 REZ|f66a6f648547af78d03e6650d6d7ccc6|1
 REZ|077041bb6b66ea722682979bcf86f66e|1
+REZ|99e180a053ac5458a110ad902fa0dd6e|3
 REZ|6a172659dcbd6344e1b89ea63f20786c|1
 REZ|caa1c061c2ace9568a038a36abf48a25|3
 REZ|5b55930ad4bc2fc98ab0d37fa53d7a59|3
@@ -22,14 +23,13 @@ REZ|274d3542bf8eff313ed96f04ff26e743|1
 REZ|2eb8dba3fd1115cc292ba861af377253|1
 REZ|2b6e5d5ff42cf859e0a34051ee14caf2|3
 REZ|c7d8345f0df3b99a79c00eefada5673a|1
-REZ|b23cbb8c5378e792e7ac624fec34b7f5|1
-MEC|162f2ba4faa79fcb40684730850ad756|Charlotte Hornets|Washington Wizards|1.62|0.00|2.40
-MEC|c0731b6c03ea0b01b78ee4293d1f0b9c|Brooklyn Nets|Oklahoma City Thunde|3.35|0.00|1.35
-MEC|d9f21ab3a43255f67dd938ca8cb7fed9|Houston Rockets|Los Angeles Lakers|1.30|0.00|2.70
+MEC|162f2ba4faa79fcb40684730850ad756|Charlotte Hornets|Washington Wizards|1.68|0.00|2.27
+MEC|de9f19b83a0f6edafafcecfa5b541362|Detroit Pistons|Denver Nuggets|1.89|0.00|2.06
+MEC|c0731b6c03ea0b01b78ee4293d1f0b9c|Brooklyn Nets|Oklahoma City Thunde|3.71|0.00|1.30
+MEC|d9f21ab3a43255f67dd938ca8cb7fed9|Houston Rockets|Los Angeles Lakers|1.33|0.00|2.55
+MEC|31e81e4a50181633553a1cc4f91472de|Dallas Mavericks|Boston Celtics|2.30|0.00|1.75
+MEC|8d7d3f1801bfae92801ef12a01683623|Milwaukee Bucks|San Antonio Spurs|6.80|0.00|1.16
+MEC|6f9f1ab05990653e8c9b6dc806d9ecae|Sacramento Kings|New Orleans Pelicans|2.17|0.00|1.73
 MEC|9a5909940102f54ed4492ad19236373b|Atlanta Hawks|Philadelphia 76ers|1.78|0.00|1.70
 MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|2.95|0.00|1.23
 MEC|660e53501179ad96e6e960f9b259529e|Detroit Pistons|Boston Celtics|2.65|0.00|1.52
-MEC|120fc94554e50c8a69e40fc70338d29d|Anadolu Efes|Valencia Basket|2.10|0.00|1.68
-MEC|00b8c7596dd7b18c072df1738fde833d|Fenerbahce SK|KK Crvena zvezda|1.29|0.00|3.35
-MEC|cf4c707a81b0eb33eadb7432a6dea13c|Hapoel Tel Aviv|Pallacanestro Olimpi|1.31|0.00|3.25
-MEC|d896b28c29cd81f60519041d67cd1361|FC Bayern Mnchen|Paris Basketball|1.74|0.00|2.00
