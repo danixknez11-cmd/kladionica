@@ -30,6 +30,6 @@ MEC|9a5909940102f54ed4492ad19236373b|Atlanta Hawks|Philadelphia 76ers|1.90|0.00|
 MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|3.05|0.00|1.25
 MEC|660e53501179ad96e6e960f9b259529e|Detroit Pistons|Boston Celtics|2.24|0.00|1.70
 MEC|c831f17ecf92e2899770e70dd077daad|Portland Trail Blaze|Memphis Grizzlies|1.55|0.00|2.54
-MEC|120fc94554e50c8a69e40fc70338d29d|Anadolu Efes|Valencia Basket|2.05|0.00|1.78
-MEC|00b8c7596dd7b18c072df1738fde833d|Fenerbahce SK|KK Crvena zvezda|1.38|0.00|3.15
-MEC|cf4c707a81b0eb33eadb7432a6dea13c|Hapoel Tel Aviv|Pallacanestro Olimpi|1.35|0.00|3.25
+MEC|120fc94554e50c8a69e40fc70338d29d|Anadolu Efes|Valencia Basket|2.00|0.00|1.84
+MEC|00b8c7596dd7b18c072df1738fde833d|Fenerbahce SK|KK Crvena zvezda|1.37|0.00|3.15
+MEC|cf4c707a81b0eb33eadb7432a6dea13c|Hapoel Tel Aviv|Pallacanestro Olimpi|1.39|0.00|3.05
