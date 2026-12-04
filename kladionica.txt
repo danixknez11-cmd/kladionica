@@ -1,5 +1,3 @@
-REZ|2dbdfa1ac3e7b7800f68b2f5467dfe76|3
-REZ|91ed2dba95756398ec7febd3bf857aab|3
 REZ|88fb69b40d4a7179985fb13ef4952d2e|3
 REZ|3b94066b7b4f0aebb4edf86db90eedfe|1
 REZ|553f927b33101f213f02080af0b0aa8f|1
@@ -12,6 +10,8 @@ REZ|4e780cd917acc3de4a557ee4e415de25|1
 REZ|f25c768a00d5a173b1e5e22a7176427c|1
 REZ|be2d10da3652e53c2cbb8a42c29a9e3e|1
 REZ|5766d2e354a9bec31d848846edcf899e|3
+REZ|8710b631f69438db26a552b01d05929e|1
+REZ|3501807d08043d51846c1b0560635af4|3
 REZ|120fc94554e50c8a69e40fc70338d29d|3
 REZ|00b8c7596dd7b18c072df1738fde833d|1
 REZ|cf4c707a81b0eb33eadb7432a6dea13c|3
@@ -19,17 +19,17 @@ REZ|d896b28c29cd81f60519041d67cd1361|3
 REZ|9fdd609365f95acc1e8ef70d8826f910|1
 REZ|1541d25fb5afda8a9ce685cb59af2ac6|3
 REZ|7a79498f7d917143e130d512d0521bbe|1
-REZ|f20ffee436df5e851cd1a97a25a087e4|3
-REZ|d54abe02837015c791eca34685669b40|3
-REZ|50ca2b6f2d713f0d49bced9241511f5c|1
 REZ|81a0c36038e6d89ebe4df0fcce190466|3
-MEC|c2d0bca6e7481862bbe33b6af92850ed|Portland Trail Blaze|Utah Jazz|1.23|0.00|4.40
+REZ|8a7c76b3c978cbf6c99ae29602b9aae8|3
+REZ|acc75cbc94e4d331aecc8fbaef409406|1
+REZ|0375b6f5d1e52ad15dad40ecb78c8fa1|3
 MEC|9a5909940102f54ed4492ad19236373b|Atlanta Hawks|Philadelphia 76ers|1.92|0.00|1.67
-MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|3.20|0.00|1.22
+MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|3.25|0.00|1.23
 MEC|660e53501179ad96e6e960f9b259529e|Detroit Pistons|Boston Celtics|2.24|0.00|1.70
 MEC|c831f17ecf92e2899770e70dd077daad|Portland Trail Blaze|Memphis Grizzlies|1.52|0.00|2.65
 MEC|019d35864041ace9e783a4c6afa43b22|Beikta JK|Panathinaikos|3.00|0.00|1.41
 MEC|0a61deda5ba5cf557f9e60fcb2241c6c|algiris|Dubai Basketball|1.59|0.00|2.46
 MEC|c806ad81afcad6c844a1b6f9e3da693d|Olympiacos|ASVEL Lyon Villeurba|1.07|0.00|9.00
-MEC|f4c392afa60ccead6063cc2a8f466541|Seattle Kraken|Dallas Stars|3.72|4.45|1.81
-MEC|be46d52cc91b6cd762b10638d00b664e|Los Angeles Kings|Minnesota Wild|2.95|4.20|2.13
+MEC|218a62ec819ad6431dd5dc200d9159ff|New York Islanders|San Jose Sharks|1.96|4.45|3.22
+MEC|cb7bf8f46cd3dc0e96887169dd05f2a4|St Louis Blues|Chicago Blackhawks|1.67|4.65|4.30
+MEC|5752b61ba32837f68f50dbf83aee464f|Vancouver Canucks|Buffalo Sabres|3.58|4.55|1.83
