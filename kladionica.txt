@@ -23,13 +23,13 @@ REZ|81a0c36038e6d89ebe4df0fcce190466|3
 REZ|8a7c76b3c978cbf6c99ae29602b9aae8|3
 REZ|acc75cbc94e4d331aecc8fbaef409406|1
 REZ|0375b6f5d1e52ad15dad40ecb78c8fa1|3
-MEC|9a5909940102f54ed4492ad19236373b|Atlanta Hawks|Philadelphia 76ers|1.94|0.00|1.68
-MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|3.25|0.00|1.26
+MEC|9a5909940102f54ed4492ad19236373b|Atlanta Hawks|Philadelphia 76ers|1.82|0.00|1.79
+MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|3.20|0.00|1.27
 MEC|660e53501179ad96e6e960f9b259529e|Detroit Pistons|Boston Celtics|2.26|0.00|1.68
 MEC|c831f17ecf92e2899770e70dd077daad|Portland Trail Blaze|Memphis Grizzlies|1.49|0.00|2.73
-MEC|019d35864041ace9e783a4c6afa43b22|Beikta JK|Panathinaikos|3.30|0.00|1.35
-MEC|0a61deda5ba5cf557f9e60fcb2241c6c|algiris|Dubai Basketball|1.59|0.00|2.46
-MEC|c806ad81afcad6c844a1b6f9e3da693d|Olympiacos|ASVEL Lyon Villeurba|1.07|0.00|9.00
-MEC|218a62ec819ad6431dd5dc200d9159ff|New York Islanders|San Jose Sharks|1.98|4.40|3.18
-MEC|cb7bf8f46cd3dc0e96887169dd05f2a4|St Louis Blues|Chicago Blackhawks|1.61|4.75|4.65
-MEC|5752b61ba32837f68f50dbf83aee464f|Vancouver Canucks|Buffalo Sabres|3.64|4.55|1.81
+MEC|c806ad81afcad6c844a1b6f9e3da693d|Olympiacos|ASVEL Lyon Villeurba|1.05|0.00|11.00
+MEC|218a62ec819ad6431dd5dc200d9159ff|New York Islanders|San Jose Sharks|2.00|4.40|3.14
+MEC|cb7bf8f46cd3dc0e96887169dd05f2a4|St Louis Blues|Chicago Blackhawks|1.60|4.75|4.75
+MEC|5752b61ba32837f68f50dbf83aee464f|Vancouver Canucks|Buffalo Sabres|3.60|4.55|1.82
+MEC|e3f669dd03b3990212177a5202480869|Anaheim Ducks|Seattle Kraken|1.83|4.60|3.54
+MEC|52ae2e941683c481406b9de58cd3baa3|Boston Bruins|Detroit Red Wings|2.05|4.26|3.23
