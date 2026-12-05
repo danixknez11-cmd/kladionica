@@ -1,6 +1,3 @@
-REZ|3b94066b7b4f0aebb4edf86db90eedfe|1
-REZ|553f927b33101f213f02080af0b0aa8f|1
-REZ|5facc89070f97fbf6de9a946d1560265|1
 REZ|08eea00093454e2dd82966653810392e|3
 REZ|d89cd439ff435e1db83d44923cf86a8b|3
 REZ|f329f72e7960849140f1eff6f520faec|3
@@ -22,14 +19,17 @@ REZ|7a79498f7d917143e130d512d0521bbe|1
 REZ|019d35864041ace9e783a4c6afa43b22|3
 REZ|0a61deda5ba5cf557f9e60fcb2241c6c|3
 REZ|c806ad81afcad6c844a1b6f9e3da693d|1
-REZ|81a0c36038e6d89ebe4df0fcce190466|3
-MEC|9a5909940102f54ed4492ad19236373b|Atlanta Hawks|Philadelphia 76ers|1.82|0.00|1.79
+REZ|8a7c76b3c978cbf6c99ae29602b9aae8|3
+REZ|acc75cbc94e4d331aecc8fbaef409406|1
+REZ|0375b6f5d1e52ad15dad40ecb78c8fa1|3
+REZ|74a492badcfb5a143c15071563f351b9|3
 MEC|efc7c7c4a8de1f77ebb8ecd5d7282038|Dallas Mavericks|San Antonio Spurs|3.20|0.00|1.27
-MEC|660e53501179ad96e6e960f9b259529e|Detroit Pistons|Boston Celtics|2.26|0.00|1.68
+MEC|660e53501179ad96e6e960f9b259529e|Detroit Pistons|Boston Celtics|2.56|0.00|1.55
 MEC|c831f17ecf92e2899770e70dd077daad|Portland Trail Blaze|Memphis Grizzlies|1.49|0.00|2.73
-MEC|028e5ee425462599c489905e1781f155|Houston Rockets|Phoenix Suns|1.20|0.00|1.01
-MEC|218a62ec819ad6431dd5dc200d9159ff|New York Islanders|San Jose Sharks|2.00|4.40|3.14
-MEC|cb7bf8f46cd3dc0e96887169dd05f2a4|St Louis Blues|Chicago Blackhawks|1.59|4.80|4.80
-MEC|5752b61ba32837f68f50dbf83aee464f|Vancouver Canucks|Buffalo Sabres|3.50|4.55|1.85
-MEC|e3f669dd03b3990212177a5202480869|Anaheim Ducks|Seattle Kraken|1.83|4.55|3.56
-MEC|52ae2e941683c481406b9de58cd3baa3|Boston Bruins|Detroit Red Wings|2.03|4.31|3.27
+MEC|028e5ee425462599c489905e1781f155|Houston Rockets|Phoenix Suns|1.22|0.00|1.01
+MEC|4e4abcf8e47129e452d8e536f709a7bb|Oklahoma City Thunde|Los Angeles Lakers|1.98|0.00|1.66
+MEC|cb7bf8f46cd3dc0e96887169dd05f2a4|St Louis Blues|Chicago Blackhawks|1.58|4.85|4.85
+MEC|5752b61ba32837f68f50dbf83aee464f|Vancouver Canucks|Buffalo Sabres|3.44|4.55|1.87
+MEC|e3f669dd03b3990212177a5202480869|Anaheim Ducks|Seattle Kraken|1.82|4.55|3.60
+MEC|52ae2e941683c481406b9de58cd3baa3|Boston Bruins|Detroit Red Wings|2.05|4.26|3.23
+MEC|7ddbb0a2ef1564cbfd54e9ce2e535aab|Montral Canadiens|Florida Panthers|2.48|4.21|2.57
