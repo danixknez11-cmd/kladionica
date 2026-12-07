@@ -1,8 +1,8 @@
-REZ|9a5909940102f54ed4492ad19236373b|1
 REZ|efc7c7c4a8de1f77ebb8ecd5d7282038|3
 REZ|660e53501179ad96e6e960f9b259529e|3
 REZ|c831f17ecf92e2899770e70dd077daad|3
-REZ|218a62ec819ad6431dd5dc200d9159ff|3
+REZ|028e5ee425462599c489905e1781f155|1
+REZ|98ce6561f79a35dda6053e2004aa78fc|1
 REZ|cb7bf8f46cd3dc0e96887169dd05f2a4|1
 REZ|5752b61ba32837f68f50dbf83aee464f|3
 REZ|e3f669dd03b3990212177a5202480869|1
@@ -18,18 +18,18 @@ REZ|04739240b7624d53dc2a21983d7f536b|1
 REZ|445739ead4aa8b65c0b90c9f6d47b0c6|1
 REZ|4c584428a1d2fa3d88888188f308bf85|1
 REZ|1b08f39f06abe1bee984e48e7724214d|3
+REZ|b844ec87c470bca9d95415c4a378cde7|1
 REZ|04d179c8e39e54b01cb2a4477a92b5f5|1
 REZ|c1b32a69a95876364c09e6c6fbae8a18|2
 REZ|88d35821624d281c227d9e8d6aa4e2b8|3
 REZ|d9b748c2294aa4a1c25edef3545c3dc1|1
-REZ|fead8c029f933d58e55e0bd36236e87e|1
-MEC|98ce6561f79a35dda6053e2004aa78fc|Utah Jazz|Milwaukee Bucks|1.58|0.00|2.10
-MEC|a0f9e8fe2bf16915a30b5f5033b2a519|Cleveland Cavaliers|Orlando Magic|1.98|0.00|2.00
-MEC|882987ed4060bb57d0b0e2304d93d5fd|New York Knicks|Washington Wizards|1.30|0.00|4.20
-MEC|2f5dbee524f4b57f556d1f8f755f9fb5|Minnesota Timberwolv|Los Angeles Clippers|1.38|0.00|3.55
-MEC|4e4abcf8e47129e452d8e536f709a7bb|Oklahoma City Thunde|Los Angeles Lakers|1.80|0.00|1.94
 MEC|c7bd9abc529347daa96b4268f0fa8c77|Denver Nuggets|Sacramento Kings|1.11|0.00|7.20
 MEC|d227a4aed470de9d15141e0e5fd3191e|Atlanta Hawks|Boston Celtics|2.20|0.00|1.55
 MEC|c3b57d1696c9a70238a581ec77f73205|Memphis Grizzlies|San Antonio Spurs|3.05|0.00|1.30
 MEC|14507e7f008c4d7cab952aec7dc9d90c|Fenerbahce SK|Anadolu Efes|1.26|0.00|3.82
 MEC|3ab90ad5d7e19cb05ef9bbe7e4e095f3|algiris|Saski Baskonia|1.20|0.00|4.33
+MEC|0da8e11a74487a1863922177eb2253dd|Hapoel Tel Aviv|ASVEL Lyon Villeurba|1.12|0.00|3.75
+MEC|e45866f913af7b16fe532f2605b0cc00|Pallacanestro Olimpi|FC Bayern Mnchen|1.33|0.00|3.20
+MEC|cc6df016593afc509d9caad02982ca59|Valencia Basket|KK Crvena zvezda|1.50|0.00|2.57
+MEC|6cb1e16fb43986d2b718c04cfc34a865|Paris Basketball|Real Madrid|2.20|0.00|1.43
+MEC|1af300143fbee13bca5263988e896a0a|Dubai Basketball|Beikta JK|1.22|0.00|4.00
