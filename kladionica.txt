@@ -3,18 +3,20 @@ REZ|d60e7fc0690e4dff121a086395e24de4|1
 REZ|dfd908bad3a3bfcae9e08bf128273b18|3
 REZ|2b7218aa25cf98318a40e6f2469a5c5d|3
 REZ|85a2379bc49135f2759709e55af0c4c6|3
+REZ|de67d90d643a0a3e7b6c41da95a1a0a5|1
 REZ|9b2b8f1670af8c1e03edf1e9f5e2e2f7|1
 REZ|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|1
 REZ|a9308d139486c3c9767c76add61aada4|2
 REZ|e2a2fa09d2bd02cdc67c863c701b4d39|3
 REZ|7064340b123ba9c9621fc6e531258efa|3
-MEC|de67d90d643a0a3e7b6c41da95a1a0a5|Washington Wizards|Portland Trail Blaze|3.65|0.00|1.36
-MEC|9309de3312832381732f0c61d63dbf50|Atlanta Hawks|Charlotte Hornets|1.44|0.00|2.80
-MEC|6d44f442ccd625d5aa74066003030039|Utah Jazz|Indiana Pacers|2.25|0.00|1.69
-MEC|d9c0710852c86a326f1fc450fb4c25cd|Brooklyn Nets|New Orleans Pelicans|1.74|0.00|2.15
-MEC|a6fc2e76df6f3a0287aa5dd686ed7adf|Orlando Magic|Toronto Raptors|1.62|0.00|2.35
-MEC|3301eda55963f5f3b07831c63daf38c8|Chicago Bulls|Detroit Pistons|2.64|0.00|1.59
-MEC|c93e7c4124dedbbbdae8c014f49b46ce|Dallas Mavericks|Phoenix Suns|1.76|0.00|2.17
+REZ|680ffa7384c1137e4ff2049506e55af2|2
+MEC|6d44f442ccd625d5aa74066003030039|Utah Jazz|Indiana Pacers|2.15|0.00|1.74
+MEC|d9c0710852c86a326f1fc450fb4c25cd|Brooklyn Nets|New Orleans Pelicans|1.77|0.00|2.10
+MEC|a6fc2e76df6f3a0287aa5dd686ed7adf|Orlando Magic|Toronto Raptors|1.61|0.00|2.40
+MEC|3301eda55963f5f3b07831c63daf38c8|Chicago Bulls|Detroit Pistons|2.62|0.00|1.60
+MEC|c93e7c4124dedbbbdae8c014f49b46ce|Dallas Mavericks|Phoenix Suns|1.72|0.00|2.26
 MEC|ab2c8ee57af001c27ae4db05e15e3b00|Los Angeles Clippers|Memphis Grizzlies|4.00|0.00|1.25
 MEC|0cda7990f86a6e800ba4b37f779cd4a7|Fenerbahce SK|Panathinaikos|1.76|0.00|2.02
 MEC|8ff0ddaa3bc2eb1acfb6044f4c568595|Hapoel Tel Aviv|Maccabi Tel Aviv|1.38|0.00|2.96
+MEC|b300497fe14bab13c503f9fd2dab7dc0|Saski Baskonia|Valencia Basket|2.76|0.00|1.43
+MEC|884cced3f061e6b9d7e04417b0efb68a|KK Partizan NIS|algiris|1.72|0.00|2.07
