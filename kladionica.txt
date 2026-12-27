@@ -8,6 +8,9 @@ REZ|9309de3312832381732f0c61d63dbf50|3
 REZ|6d44f442ccd625d5aa74066003030039|3
 REZ|d9c0710852c86a326f1fc450fb4c25cd|1
 REZ|a6fc2e76df6f3a0287aa5dd686ed7adf|1
+REZ|3301eda55963f5f3b07831c63daf38c8|3
+REZ|c93e7c4124dedbbbdae8c014f49b46ce|1
+REZ|ab2c8ee57af001c27ae4db05e15e3b00|3
 REZ|a8e5bf71e712f21d9f3973c9c69023aa|1
 REZ|93c0f4b947b1a354841affcf8e99b8ae|1
 REZ|70b95f3850ff4ba8618fb4864097e523|1
@@ -15,20 +18,18 @@ REZ|f691318dc906e602eb3d1a9e565f7923|1
 REZ|62a4b244f1e462dd282a30f5a2bf255d|1
 REZ|9128196a21d38371bc9caae9e2b5c446|1
 REZ|7188f7b47ab2edcafc4395f30da31e56|3
+REZ|4c52cf54dd18d7bfcf78e8a1dcab9f3f|1
+REZ|cc30631327306a79d55eefb6e8533254|1
+REZ|5f1cdbe314b89155d9de7d41a4d30e41|1
+REZ|20565efdaf22f0c9642cd9ff2475a188|1
 REZ|9b2b8f1670af8c1e03edf1e9f5e2e2f7|1
-REZ|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|1
-REZ|a9308d139486c3c9767c76add61aada4|2
-REZ|e2a2fa09d2bd02cdc67c863c701b4d39|3
-REZ|7064340b123ba9c9621fc6e531258efa|3
-REZ|680ffa7384c1137e4ff2049506e55af2|2
-REZ|ea74062cacb8d0c5b9267b578f2c63db|3
-MEC|ab2c8ee57af001c27ae4db05e15e3b00|Los Angeles Clippers|Memphis Grizzlies|4.00|0.00|1.25
-MEC|1d08c42d1c7e9e05aa7999caa59e843d|Houston Rockets|Oklahoma City Thunde|1.13|0.00|8.00
-MEC|0bc6f06ce733090aebc162502efa0d7d|New York Knicks|Brooklyn Nets|1.22|0.00|5.10
-MEC|6096ed1bf26268622d4bc6f3da0f0c7d|Miami Heat|Charlotte Hornets|1.28|0.00|4.20
-MEC|c5c7e995033853dc33d3f59eec77f0d5|Cleveland Cavaliers|Washington Wizards|1.22|0.00|5.30
-MEC|5629844b64f516e3ac845e724ab277ff|Orlando Magic|Milwaukee Bucks|1.36|0.00|3.70
-MEC|c9278850beae8cad061017701480f1cd|Sacramento Kings|Utah Jazz|2.28|0.00|1.75
-MEC|f6dae664b09deb354075b57032fdf18c|San Antonio Spurs|Atlanta Hawks|1.42|0.00|3.00
+MEC|1d08c42d1c7e9e05aa7999caa59e843d|Houston Rockets|Oklahoma City Thunde|1.10|0.00|10.00
+MEC|0bc6f06ce733090aebc162502efa0d7d|New York Knicks|Brooklyn Nets|1.22|0.00|5.30
+MEC|6096ed1bf26268622d4bc6f3da0f0c7d|Miami Heat|Charlotte Hornets|1.28|0.00|4.30
+MEC|c5c7e995033853dc33d3f59eec77f0d5|Cleveland Cavaliers|Washington Wizards|1.22|0.00|5.20
+MEC|5629844b64f516e3ac845e724ab277ff|Orlando Magic|Milwaukee Bucks|1.36|0.00|3.65
+MEC|c9278850beae8cad061017701480f1cd|Sacramento Kings|Utah Jazz|2.16|0.00|1.82
+MEC|f6dae664b09deb354075b57032fdf18c|San Antonio Spurs|Atlanta Hawks|1.44|0.00|2.89
 MEC|c15b99332759d26013dbcfb249f371cb|Detroit Pistons|Portland Trail Blaze|1.67|0.00|2.30
-MEC|169054107e05e46cd457492d878e90fe|Denver Nuggets|Indiana Pacers|1.26|0.00|4.06
+MEC|169054107e05e46cd457492d878e90fe|Denver Nuggets|Indiana Pacers|1.25|0.00|4.16
+MEC|0c4be7559b2ad55500930c8d4fb66a9f|Golden State Warrior|Minnesota Timberwolv|2.00|0.00|1.83
