@@ -1,5 +1,3 @@
-REZ|d60e7fc0690e4dff121a086395e24de4|1
-REZ|dfd908bad3a3bfcae9e08bf128273b18|3
 REZ|2b7218aa25cf98318a40e6f2469a5c5d|3
 REZ|85a2379bc49135f2759709e55af0c4c6|3
 REZ|de67d90d643a0a3e7b6c41da95a1a0a5|1
@@ -10,6 +8,7 @@ REZ|a6fc2e76df6f3a0287aa5dd686ed7adf|1
 REZ|3301eda55963f5f3b07831c63daf38c8|3
 REZ|c93e7c4124dedbbbdae8c014f49b46ce|1
 REZ|ab2c8ee57af001c27ae4db05e15e3b00|3
+REZ|1d08c42d1c7e9e05aa7999caa59e843d|3
 REZ|a8e5bf71e712f21d9f3973c9c69023aa|1
 REZ|93c0f4b947b1a354841affcf8e99b8ae|1
 REZ|70b95f3850ff4ba8618fb4864097e523|1
@@ -21,15 +20,16 @@ REZ|4c52cf54dd18d7bfcf78e8a1dcab9f3f|1
 REZ|cc30631327306a79d55eefb6e8533254|1
 REZ|5f1cdbe314b89155d9de7d41a4d30e41|1
 REZ|20565efdaf22f0c9642cd9ff2475a188|1
+REZ|1e8d56ec5f70293f01479836b0851ced|1
 REZ|9b2b8f1670af8c1e03edf1e9f5e2e2f7|1
 REZ|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|1
-MEC|1d08c42d1c7e9e05aa7999caa59e843d|Houston Rockets|Oklahoma City Thunde|1.10|0.00|10.50
-MEC|0bc6f06ce733090aebc162502efa0d7d|New York Knicks|Brooklyn Nets|1.25|0.00|4.80
-MEC|6096ed1bf26268622d4bc6f3da0f0c7d|Miami Heat|Charlotte Hornets|1.27|0.00|4.50
-MEC|c5c7e995033853dc33d3f59eec77f0d5|Cleveland Cavaliers|Washington Wizards|1.28|0.00|4.40
-MEC|5629844b64f516e3ac845e724ab277ff|Orlando Magic|Milwaukee Bucks|1.33|0.00|3.90
-MEC|c9278850beae8cad061017701480f1cd|Sacramento Kings|Utah Jazz|2.34|0.00|1.73
-MEC|f6dae664b09deb354075b57032fdf18c|San Antonio Spurs|Atlanta Hawks|1.51|0.00|2.70
-MEC|c15b99332759d26013dbcfb249f371cb|Detroit Pistons|Portland Trail Blaze|1.80|0.00|2.05
-MEC|169054107e05e46cd457492d878e90fe|Denver Nuggets|Indiana Pacers|1.23|0.00|4.44
-MEC|0c4be7559b2ad55500930c8d4fb66a9f|Golden State Warrior|Minnesota Timberwolv|1.95|0.00|1.87
+MEC|169054107e05e46cd457492d878e90fe|Denver Nuggets|Indiana Pacers|1.20|0.00|4.83
+MEC|0c4be7559b2ad55500930c8d4fb66a9f|Golden State Warrior|Minnesota Timberwolv|1.93|0.00|1.89
+MEC|905903cb978f25e3d19378be9f4d166a|Los Angeles Clippers|Philadelphia 76ers|3.90|0.00|1.26
+MEC|63b6ce78d173fb2b424ca34daf663502|Los Angeles Lakers|Memphis Grizzlies|1.99|0.00|1.80
+MEC|0cda7990f86a6e800ba4b37f779cd4a7|Fenerbahce SK|Panathinaikos|1.76|0.00|2.02
+MEC|8ff0ddaa3bc2eb1acfb6044f4c568595|Hapoel Tel Aviv|Maccabi Tel Aviv|1.38|0.00|2.96
+MEC|b300497fe14bab13c503f9fd2dab7dc0|Saski Baskonia|Valencia Basket|2.76|0.00|1.43
+MEC|884cced3f061e6b9d7e04417b0efb68a|KK Partizan NIS|algiris|1.72|0.00|2.07
+MEC|01a3f57de809ab06bcc617d4ad581ec6|Real Madrid|Dubai Basketball|1.42|0.00|2.90
+MEC|203d275cfb5d9df0f71128509ef9bef8|Anadolu Efes|FC Barcelona Bsquet|1.60|0.00|2.43
