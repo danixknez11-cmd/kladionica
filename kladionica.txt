@@ -16,20 +16,20 @@ REZ|8ff0ddaa3bc2eb1acfb6044f4c568595|1
 REZ|b300497fe14bab13c503f9fd2dab7dc0|3
 REZ|884cced3f061e6b9d7e04417b0efb68a|1
 REZ|01a3f57de809ab06bcc617d4ad581ec6|3
-REZ|25b713fba7117a73a8bc7aa6d4c2f4f4|1
+REZ|203d275cfb5d9df0f71128509ef9bef8|1
+REZ|4e95ffcf3172f1913a2f19055a53c1a3|3
 REZ|48793bcb274ba526dc7fcec8f236566c|1
 REZ|adacbf80f8e838205af348bb486af4ea|3
 REZ|9bd3d6ead60b2da1986273290a6a5975|1
 REZ|ddda2bd7af9441513bebe7d0814792ea|1
 REZ|ef02c612fcf65755e297bc367ff2f1d4|3
-REZ|2351c7f3eb58e0c620551c74f201849a|3
 MEC|9a72878e17a23550f37b45ef493181a6|Detroit Pistons|New Orleans Pelicans|1.25|0.00|4.00
-MEC|4e10de9a396f152d6bb6b718c7a30d2f|Toronto Raptors|Washington Wizards|1.35|0.00|3.35
-MEC|79a6bc9f88e9fe5c3bd2da5b741ff0b6|Chicago Bulls|Boston Celtics|4.80|0.00|1.18
-MEC|3a1916abebfd93832e2e4509c09135a8|Utah Jazz|New York Knicks|2.80|0.00|1.48
-MEC|2067f17f6f4960ab53cebd83111bac60|Phoenix Suns|Philadelphia 76ers|1.58|0.00|2.29
-MEC|9391e1cfef8d16e9f36568a37301f825|Golden State Warrior|Houston Rockets|3.15|0.00|1.34
-MEC|203d275cfb5d9df0f71128509ef9bef8|Anadolu Efes|FC Barcelona Bsquet|1.56|0.00|2.54
-MEC|4e95ffcf3172f1913a2f19055a53c1a3|ASVEL Lyon Villeurba|Olympiacos|5.37|0.00|1.18
-MEC|1ed684c85a453acdae58f39ac0351b4d|FC Bayern Mnchen|Beikta JK|1.39|0.00|2.75
-MEC|ae9418c003f2ef25fca0475d187d4086|Virtus Segafredo Bol|Pallacanestro Olimpi|1.67|0.00|2.29
+MEC|4e10de9a396f152d6bb6b718c7a30d2f|Toronto Raptors|Washington Wizards|1.32|0.00|3.56
+MEC|79a6bc9f88e9fe5c3bd2da5b741ff0b6|Chicago Bulls|Boston Celtics|5.20|0.00|1.15
+MEC|3a1916abebfd93832e2e4509c09135a8|Utah Jazz|New York Knicks|2.77|0.00|1.49
+MEC|2067f17f6f4960ab53cebd83111bac60|Phoenix Suns|Philadelphia 76ers|1.58|0.00|2.40
+MEC|9391e1cfef8d16e9f36568a37301f825|Golden State Warrior|Houston Rockets|3.20|0.00|1.33
+MEC|82accebb69088402498766087ab25628|New York Islanders|Washington Capitals|2.95|4.20|2.11
+MEC|07ccd6d514e65a8a31a3dd41323b6560|Florida Panthers|Buffalo Sabres|1.91|4.40|3.35
+MEC|52c5f49ae1d74d56519ccc29c09e94ce|Boston Bruins|Edmonton Oilers|2.85|4.20|2.20
+MEC|0b27e75fa01799a7ccb12fc471360ca3|Vancouver Canucks|Seattle Kraken|2.50|4.20|2.42
