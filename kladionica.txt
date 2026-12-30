@@ -8,6 +8,9 @@ REZ|e8c2d04da871e5407475648c46072552|1
 REZ|0fbfb5212bfa372cab98c23f8177d015|3
 REZ|0e023bf1f7ff2a61820cef4bd15c82ba|1
 REZ|b219621a6cfcc507d0aaf8290c2600e0|1
+REZ|c8bd3a929fd86a39fe412323fdc811af|3
+REZ|aac71b496263ce2637259cbac589d7bd|1
+REZ|d71e6cdb6fb61191229763c7fbf314cb|1
 REZ|0cda7990f86a6e800ba4b37f779cd4a7|1
 REZ|8ff0ddaa3bc2eb1acfb6044f4c568595|1
 REZ|b300497fe14bab13c503f9fd2dab7dc0|3
@@ -20,16 +23,13 @@ REZ|9bd3d6ead60b2da1986273290a6a5975|1
 REZ|ddda2bd7af9441513bebe7d0814792ea|1
 REZ|ef02c612fcf65755e297bc367ff2f1d4|3
 REZ|2351c7f3eb58e0c620551c74f201849a|3
-REZ|798ea98ccb0a87fbaea66490a44c118d|3
-REZ|13517b835ce722c42b965a7fad917f75|1
-REZ|1aeb9d5e195d1cea9881837f6ec2f450|1
 MEC|9a72878e17a23550f37b45ef493181a6|Detroit Pistons|New Orleans Pelicans|1.25|0.00|4.00
-MEC|4e10de9a396f152d6bb6b718c7a30d2f|Toronto Raptors|Washington Wizards|1.28|0.00|3.15
-MEC|79a6bc9f88e9fe5c3bd2da5b741ff0b6|Chicago Bulls|Boston Celtics|5.20|0.00|1.15
-MEC|3a1916abebfd93832e2e4509c09135a8|Utah Jazz|New York Knicks|2.35|0.00|1.47
-MEC|203d275cfb5d9df0f71128509ef9bef8|Anadolu Efes|FC Barcelona Bsquet|1.60|0.00|2.43
-MEC|4e95ffcf3172f1913a2f19055a53c1a3|ASVEL Lyon Villeurba|Olympiacos|5.69|0.00|1.16
-MEC|1ed684c85a453acdae58f39ac0351b4d|FC Bayern Mnchen|Beikta JK|1.36|0.00|2.60
-MEC|ae9418c003f2ef25fca0475d187d4086|Virtus Segafredo Bol|Pallacanestro Olimpi|1.65|0.00|2.33
-MEC|1a7f36b268c716b94643afcf7c046ce9|Paris Basketball|KK Crvena zvezda|1.76|0.00|2.14
-MEC|82accebb69088402498766087ab25628|New York Islanders|Washington Capitals|2.85|4.05|2.20
+MEC|4e10de9a396f152d6bb6b718c7a30d2f|Toronto Raptors|Washington Wizards|1.35|0.00|3.35
+MEC|79a6bc9f88e9fe5c3bd2da5b741ff0b6|Chicago Bulls|Boston Celtics|4.80|0.00|1.18
+MEC|3a1916abebfd93832e2e4509c09135a8|Utah Jazz|New York Knicks|2.80|0.00|1.48
+MEC|2067f17f6f4960ab53cebd83111bac60|Phoenix Suns|Philadelphia 76ers|1.58|0.00|2.29
+MEC|9391e1cfef8d16e9f36568a37301f825|Golden State Warrior|Houston Rockets|3.15|0.00|1.34
+MEC|203d275cfb5d9df0f71128509ef9bef8|Anadolu Efes|FC Barcelona Bsquet|1.56|0.00|2.54
+MEC|4e95ffcf3172f1913a2f19055a53c1a3|ASVEL Lyon Villeurba|Olympiacos|5.37|0.00|1.18
+MEC|1ed684c85a453acdae58f39ac0351b4d|FC Bayern Mnchen|Beikta JK|1.39|0.00|2.75
+MEC|ae9418c003f2ef25fca0475d187d4086|Virtus Segafredo Bol|Pallacanestro Olimpi|1.67|0.00|2.29
